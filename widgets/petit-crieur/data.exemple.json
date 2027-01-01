@@ -1,0 +1,11 @@
+{
+  "at": "2027-01-01T05:10:00Z",
+  "stories": [
+    {"title": "Des IA fragilisent le chiffrement du web", "why": "Cinq agences américaines demandent d'agir vite.", "source": "Tom's Hardware", "link": "https://www.tomshardware.com/tech-industry/cyber-security/nsa-cisa-and-nist-confirm-ai-discovered-weaknesses-in-public-key-cryptography-us-government-urges-immediate-mitigation-as-chrome-and-firefox-prepare-to-drop-p-256-certificates-by-march-2027"},
+    {"title": "Du code de modèles Gemini volé chez Google", "why": "Anthropic, aussi visé, dit avoir tenu bon.", "source": "BleepingComputer", "link": "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/"},
+    {"title": "Anthropic attaqué en justice pour Claude Desktop", "why": "L'app inspectait les ordinateurs en secret.", "source": "Digital Trends", "link": "https://www.digitaltrends.com/computing/anthropic-claude-desktop-class-action-lawsuit/"},
+    {"title": "Cyberattaques à l'IA : deux États US en urgence", "why": "Le Wyoming mobilise sa Garde nationale.", "source": "Mashable", "link": "https://mashable.com/tech/wyoming-ai-cyberattack-state-of-emergency"},
+    {"title": "China Telecom ouvre son modèle Xing4.1-Flash", "why": "285 milliards de paramètres, licence libre.", "source": "AI.info", "link": "https://ai.info/news/china-telecom-xing41-flash-open-weights"},
+    {"title": "Xiaomi lance un modèle pour robots polyvalents", "why": "200 tâches sans réglage dédié, selon Xiaomi.", "source": "AI.info", "link": "https://ai.info/news/xiaomi-robotics-2-foundation-model"}
+  ]
+}

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-16 -12 130 126" width="520" height="504" role="img" aria-label="Le petit crieur saute, cligne des yeux et agite son journal">
+<style>
+.corps{animation:saut 3s cubic-bezier(.3,0,.3,1) infinite}
+.bras{transform-origin:13px 51px;animation:bras 3s ease-in-out infinite}
+.journal{transform-origin:64px 76px;animation:journal 3s ease-in-out infinite}
+.casquette{transform-origin:22px 34px;animation:casquette 3s ease-out infinite}
+.pupilles{animation:regard 6s ease-in-out infinite}
+.yeux{transform-origin:50px 52px;animation:clin 3s linear infinite}
+.sourire{animation:sourire 3s step-end infinite}.cri{animation:cri 3s step-end infinite}
+.ombre{transform-origin:49px 107px;animation:ombre 3s ease-in-out infinite}
+@keyframes saut{0%,30%,62%,100%{transform:translateY(0)}36%{transform:translateY(3px)}44%{transform:translateY(-10px)}51%{transform:translateY(0)}56%{transform:translateY(-5px)}}
+@keyframes bras{0%,32%,70%,100%{transform:rotate(24deg)}42%,54%{transform:rotate(150deg)}48%,60%{transform:rotate(120deg)}}
+@keyframes journal{0%,32%,70%,100%{transform:rotate(-6deg)}42%,54%{transform:translateY(-10px) rotate(10deg)}48%,60%{transform:translateY(-10px) rotate(-8deg)}}
+@keyframes casquette{0%,42%,60%,100%{transform:none}48%{transform:translateY(-5px) rotate(-7deg)}}
+@keyframes regard{0%,20%,100%{transform:translate(3px,1px)}28%,45%{transform:translate(0,-3px)}55%,80%{transform:translate(-3px,1px)}}
+@keyframes clin{0%,12%,18%,84%,90%,100%{transform:scaleY(1)}15%,87%{transform:scaleY(.08)}}
+@keyframes sourire{0%{opacity:1}38%{opacity:0}64%{opacity:1}}
+@keyframes cri{0%{opacity:0}38%{opacity:1}64%{opacity:0}}
+@keyframes ombre{0%,30%,62%,100%{transform:scaleX(1)}44%{transform:scaleX(.8)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}.cri{opacity:0}}
+</style>
+<rect x="-16" y="-12" width="130" height="126" rx="20"/>
+<ellipse class="ombre" cx="49" cy="106" rx="30" ry="3" fill="#2E2C20"/>
+<path fill="#FF3833" d="M34 74h9v26h-9zM55 74h9v26h-9z"/><path fill="#FFF8BC" d="M31.500 97h10a3.500 3.500 0 0 1 0 7h-10a3.500 3.500 0 0 1 0-7zM56.500 97h10a3.500 3.500 0 0 1 0 7h-10a3.500 3.500 0 0 1 0-7z"/>
+<g class="corps">
+<rect class="bras" x="8" y="46" width="10" height="30" rx="5" fill="#FF3833"/>
+<circle cx="49" cy="54" r="34" fill="#FF3833"/>
+<g class="yeux"><circle cx="34" cy="52" r="9" fill="#FFF8BC"/><circle cx="53" cy="52" r="9" fill="#FFF8BC"/><g class="pupilles"><circle cx="34" cy="52" r="4"/><circle cx="53" cy="52" r="4"/></g></g>
+<path class="sourire" d="M35 66q9 16 18 0z"/><circle class="cri" cx="44" cy="72" r="7"/>
+<g class="casquette" fill="#FFF8BC"><path d="M20 33C20 15.500 32.300 8 48 8s28 7.500 28 25z"/><rect x="46" y="29" width="40" height="7" rx="3.500"/></g>
+<g class="journal"><rect x="64" y="48" width="34" height="42" rx="3" fill="#FFF8BC" stroke="#000" stroke-width="2"/><path d="M70 55h22v7H70zM70 67h22v3H70zM70 74h22v3H70zM70 81h14v3H70z"/><circle cx="64.500" cy="75" r="5.500" fill="#FF3833"/></g>
+</g></svg>

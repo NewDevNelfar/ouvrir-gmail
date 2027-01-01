@@ -1,0 +1,4 @@
+{"skill": "97be1c24.b431f640", "harness": "1.1", "name": "Le petit crieur", "prompt": "Une newsletter de ce qu'il se passe dans le monde de l'IA, avec de jolies animations de cartoon qui mettent en avant un petit personnage.",
+ "look": {"level": 4, "style": "Le petit crieur", "idea": "This morning's AI news, told by a newsboy", "hero": "a round red newsboy with a cap who holds the paper and tells 1 story at a time", "archetype": "picture", "palette": "black, ivory and vermilion, as in the person's own art direction", "type": "default"},
+ "hosts": [], "location": false, "settings": [], "connector": null, "feed": true,
+ "updates": [{"kind": "routine", "origin": "inferred", "cron": "CRON_TZ=Europe/Paris 47 6 * * *", "when": "chaque matin vers 7 h", "reads": [], "most": {"stories": 6}}, {"kind": "clock", "origin": "inferred", "every": 240}]}

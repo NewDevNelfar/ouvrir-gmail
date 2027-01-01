@@ -1,0 +1,47 @@
+{
+ "skill": "f578aba9.8a23bd7a",
+ "harness": "1.1",
+ "name": "Ma journée",
+ "prompt": "Un résumé de ma journée avec la date et la température, la météo et une todo de mes emails (Gmail), mis à jour chaque matin vers 7 h. Sans le planning.",
+ "look": {
+  "level": 3,
+  "style": "Tout s'emboîte",
+  "idea": "The day as a poster, then its to-dos",
+  "hero": "The date cut into pieces in the person's own typeface, with a red disc that holds the temperature, and the word of the sky fitted right under it",
+  "archetype": "picture",
+  "palette": "pure black, ivory letters, 1 of 4 light colors for the day, red discs",
+  "type": "the person's own block letters for the date and the sky, wide black type for captions, bold for titles"
+ },
+ "hosts": [
+  "api.open-meteo.com"
+ ],
+ "location": false,
+ "settings": [],
+ "connector": null,
+ "feed": true,
+ "updates": [
+  {
+   "kind": "routine",
+   "origin": "asked",
+   "words": "chaque matin vers 7 h",
+   "cron": "CRON_TZ=Europe/Paris 34 6 * * *",
+   "when": "chaque matin vers 7 h",
+   "reads": [
+    "Gmail"
+   ],
+   "most": {
+    "mails": 5
+   }
+  },
+  {
+   "kind": "poll",
+   "origin": "inferred",
+   "minutes": 60
+  },
+  {
+   "kind": "clock",
+   "origin": "inferred",
+   "every": 60
+  }
+ ]
+}

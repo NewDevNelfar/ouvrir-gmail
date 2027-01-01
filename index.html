@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Ouvrir dans Gmail</title>
+<style>
+  body { margin: 0; min-height: 100vh; min-height: 100dvh; display: grid; place-content: center; gap: 16px; padding: 24px; box-sizing: border-box; background: #000; color: #FFF8BC; font: 600 17px/1.4 -apple-system, system-ui, sans-serif; text-align: center; }
+  a { color: inherit; padding: 14px 20px; }
+  #app { background: #FF3833; color: #000; border-radius: 14px; font-weight: 800; text-decoration: none; }
+  [hidden] { display: none; }
+</style>
+</head>
+<body>
+<p id="none" hidden>Ce lien ne désigne aucun mail.</p>
+<a id="app" hidden>Ouvrir dans Gmail</a>
+<a id="web" hidden>Ouvrir sur le web</a>
+<script>
+// The mail is named after the "#", which the browser never sends to the server.
+// Only a decimal thread number and a plain address are accepted, and the only targets are Gmail's.
+function targets(hash) {
+  const p = new URLSearchParams(hash.replace(/^#/, "")), t = p.get("t") || "", u = p.get("u") || "";
+  if (!/^\d{10,20}$/.test(t) || !/^[\w.+-]+@[\w-]+(\.[\w-]+)+$/.test(u)) return null;
+  const account = encodeURIComponent(u);
+  return {
+    app: "googlegmail://conversation/?conversationID=thread-f:" + t + "&account=" + account,
+    web: "https://mail.google.com/mail/?authuser=" + account + "#all/thread-f:" + t,
+  };
+}
+const to = targets(location.hash), el = id => document.getElementById(id);
+if (to) {
+  for (const k of ["app", "web"]) { el(k).href = to[k]; el(k).hidden = false; }
+  location.href = to.app;
+} else el("none").hidden = false;
+</script>
+</body>
+</html>
